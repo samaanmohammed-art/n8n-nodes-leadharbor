@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-leadharbor.linkedInJobsScraper",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://github.com/samaanmohammed-art/n8n-nodes-leadharbor#credentials" }],
+		"primaryDocumentation": [{ "url": "https://github.com/samaanmohammed-art/n8n-nodes-leadharbor#readme" }]
+	}
+}
